@@ -1,0 +1,18 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "Z6FT86A5JZ.com.boxfinder.app"
+        ],
+        "components": [
+          {
+            "/": "/join/*",
+            "comment": "Allow BoxFinder invite links to open in the iOS app."
+          }
+        ]
+      }
+    ]
+  }
+}
